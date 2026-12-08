@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E293B"/><stop offset="100%" stop-color="#2563EB"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="650" cy="320" r="145" fill="#F59E0B" opacity="0.22"/>
+  <rect x="52" y="54" width="205" height="34" rx="17" fill="#F59E0B"/>
+  <text x="154" y="76" text-anchor="middle" fill="#0F172A" font-family="Arial,sans-serif" font-size="14" font-weight="bold">KEGIATAN KOMUNITAS</text>
+  <text x="52" y="170" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="40" font-weight="bold">East Java Fullstack</text>
+  <text x="52" y="220" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="40" font-weight="bold">Developer Meetup #18</text>
+  <text x="52" y="272" fill="#DBEAFE" font-family="Arial,sans-serif" font-size="19">Lightning Talks &#8226; Code Review &#8226; Networking</text>
+  <rect x="52" y="340" width="240" height="52" rx="10" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.3)"/>
+  <text x="72" y="372" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" font-weight="bold">TIKETIN COMMUNITY</text>
+</svg>

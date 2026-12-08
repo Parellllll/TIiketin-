@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#123B72"/><stop offset="100%" stop-color="#2563EB"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="680" cy="90" r="140" fill="#F59E0B" opacity="0.22"/>
+  <circle cx="120" cy="390" r="110" fill="#FFFFFF" opacity="0.08"/>
+  <rect x="52" y="54" width="190" height="34" rx="17" fill="#F59E0B"/>
+  <text x="147" y="76" text-anchor="middle" fill="#0F172A" font-family="Arial,sans-serif" font-size="14" font-weight="bold">SEMINAR &amp; WORKSHOP</text>
+  <text x="52" y="168" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="40" font-weight="bold">Web Architecture &amp;</text>
+  <text x="52" y="218" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="40" font-weight="bold">CodeIgniter 4 Summit</text>
+  <text x="52" y="270" fill="#DBEAFE" font-family="Arial,sans-serif" font-size="19">Surabaya &#8226; Workshop Praktik &#8226; E-Sertifikat</text>
+  <rect x="52" y="340" width="240" height="52" rx="10" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.3)"/>
+  <text x="72" y="372" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" font-weight="bold">TIKETIN OFFICIAL</text>
+</svg>
